@@ -55,4 +55,4 @@ Sous Windows, ouvrir `CubeSolver.sln` dans Visual Studio.
 ## 👥 Auteurs
 
 - [Yael](https://github.com/yaellgrs)
-- [Enzo / Tageule](https://github.com/...)
+- [Enzo](https://github.com/Zozoledev)
